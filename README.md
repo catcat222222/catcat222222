@@ -8,7 +8,7 @@
 
 ### [twchips](https://github.com/catcat222222/twchips) — 台灣市場籌碼資料
 
-這裡唯一能 `pip install` 的東西。期交所三大法人與日行情、證交所三大法人買賣超與融資融券，不用註冊不用 token，一行拿到乾淨的 DataFrame。會做它是因為這段爬蟲每個看籌碼的人大概都自己重寫過一遍。
+期交所三大法人與日行情、證交所三大法人買賣超與融資融券，會做它是因為這段爬蟲每個看籌碼的人大概都自己重寫過一遍。
 
 ### [台指部位盤後結算 Dashboard](https://github.com/catcat222222/my-trading-dashboard)
 

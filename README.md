@@ -4,6 +4,11 @@
 
 ---
 
+### [earnings-snapshots](https://github.com/catcat222222/earnings-snapshots)
+
+追蹤清單裡的公司一發財報，隔天早上自動跑出一頁：取數、畫圖、套版各是一支腳本。唯一不能自動的是先寫出這季的一句話，寫不出來就不出圖。
+[線上瀏覽 →](https://catcat222222.github.io/earnings-snapshots/)
+
 ### [twchips](https://github.com/catcat222222/twchips) — 台灣市場籌碼資料
 
 期交所三大法人與日行情、證交所三大法人買賣超與融資融券，會做它是因為這段爬蟲每個看籌碼的人大概都自己重寫過一遍。

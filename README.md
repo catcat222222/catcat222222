@@ -6,7 +6,7 @@
 
 ### [earnings-snapshots](https://github.com/catcat222222/earnings-snapshots)
 
-追蹤清單裡的公司一發財報，隔天早上自動跑出一頁：取數、畫圖、套版各是一支腳本。唯一不能自動的是先寫出這季的一句話，寫不出來就不出圖。
+追蹤清單裡的公司一發財報，隔天早上自動跑出一頁：取數、畫圖、套版各是一支腳本。
 [線上瀏覽 →](https://catcat222222.github.io/earnings-snapshots/)
 
 ### [twchips](https://github.com/catcat222222/twchips) — 台灣市場籌碼資料

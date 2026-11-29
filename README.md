@@ -18,6 +18,11 @@
 選擇權部位的盤後風險管線：結算價反推 IV、Greeks 填回部位、台幣風險、損益曲線。Black-76，純前端單檔。
 [線上互動頁 →](https://catcat222222.github.io/my-trading-dashboard/)
 
+### [台指期交易模擬](https://github.com/catcat222222/taiex-game)
+
+從 2001 年至今的台指期日盤 15 分 K 隨機抽一段，按住才會跑，上下拖調多空槓桿（最多 17 倍），30 秒一局，結算看報酬和 MDD。
+[線上玩 →](https://catcat222222.github.io/taiex-game/)
+
 ### [B Brain](https://github.com/catcat222222/b-brain)
 
 用 Claude 和 Obsidian 搭的投資研究系統。
